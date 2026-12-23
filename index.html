@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aru_language — Изучай языки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">aru_language<span>.</span></div>
+    <p>Твой маленький шаг к большим знаниям ✨</p>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <span class="tag">LANGUAGE LEARNING</span>
+            <h1>Изучай языки<br>с удовольствием 💙</h1>
+            <p>Новые слова, произношение и интересные тесты — всё в одном месте.</p>
+        </div>
+        <div class="welcome-icon">🌍</div>
+    </section>
+
+    <section class="section">
+        <h2>Выбери язык</h2>
+        <div class="language-grid">
+            <button class="language-btn active" data-language="Китайский">🇨🇳 Китайский</button>
+            <button class="language-btn" data-language="Английский">🇬🇧 Английский</button>
+            <button class="language-btn" data-language="Корейский">🇰🇷 Корейский</button>
+            <button class="language-btn" data-language="Японский">🇯🇵 Японский</button>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Мой прогресс</h2>
+            <span>📊</span>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>📚</span>
+                <strong id="learnedCount">0</strong>
+                <small>Изучено слов</small>
+            </div>
+            <div class="stat-card">
+                <span>🎯</span>
+                <strong id="accuracy">0%</strong>
+                <small>Правильных ответов</small>
+            </div>
+            <div class="stat-card">
+                <span>🌟</span>
+                <strong id="totalWords">40</strong>
+                <small>Всего слов</small>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Словарь</h2>
+            <span>📖</span>
+        </div>
+        <div id="wordsList" class="words-grid"></div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Проверь себя</h2>
+            <span>🧠</span>
+        </div>
+        <div class="test-box">
+            <p>Проверь, насколько хорошо ты запомнил новые слова.</p>
+            <button id="startTest" class="primary-btn">Начать тест</button>
+            <div id="testContainer"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>AI Teacher</h2>
+            <span>🤖</span>
+        </div>
+        <div class="ai-box">
+            <p>Напиши вопрос или попроси перевод слова.</p>
+            <div id="chatMessages" class="chat-messages">
+                <p class="ai-message">AI Teacher: Привет! Я помогу тебе учить новые слова 💙</p>
+            </div>
+            <div class="chat-input">
+                <input id="aiInput" type="text" placeholder="Напиши сообщение...">
+                <button id="askAI">➤</button>
+            </div>
+            <small class="demo-note">Демонстрационный режим: ответы подготовлены заранее.</small>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>aru_language 💙</h3>
+    <p>Учись каждый день и достигай своих целей!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
